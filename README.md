@@ -1,6 +1,6 @@
 # Analisis Pola dan Prediksi Konsumsi Listrik Rumah Tangga Berbasis Data Deret Waktu Skala Besar
 
-Tugas Besar Mahadata (IF25-40402) — Program Studi Teknik Informatika, Institut Teknologi Sumatera.  
+Tugas Besar Mahadata (IF25-40402) — Program Studi Teknik Informatika, Institut Teknologi Sumatera. 
 Kelompok 8 (Kelas R) — Dosen pengampu: Meida Cahyo Untoro, S.Kom., M.Kom.
 
 - **Repositori GitHub:** [https://github.com/Khorian/mahadata-if25-40402-kel-8-prediksi-konsumsi-listrik](https://github.com/Khorian/mahadata-if25-40402-kel-8-prediksi-konsumsi-listrik)
