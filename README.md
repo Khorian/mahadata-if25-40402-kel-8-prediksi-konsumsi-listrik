@@ -147,7 +147,6 @@ Hasil lengkap dan pembahasan: lihat laporan akhir (`docs/laporan-akhir.pdf`).
 - **Penggunaan Alat Bantu AI:** Alat bantu berbasis kecerdasan artifisial digunakan secara terbatas untuk membantu penyusunan dokumentasi dan referensi penulisan kode; seluruh kode sumber telah ditinjau, diuji, dan dipahami oleh setiap anggota kelompok.
 - **Lisensi kode:** 
 Kode sumber proyek ini dilisensikan di bawah MIT License.
-
 Pengguna diperbolehkan menggunakan, menyalin, memodifikasi,
 dan mendistribusikan kode sumber dengan tetap mencantumkan
 hak cipta dan ketentuan lisensi yang berlaku.
