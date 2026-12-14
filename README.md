@@ -150,12 +150,9 @@ Kode sumber proyek ini dilisensikan di bawah MIT License.
 Pengguna diperbolehkan menggunakan, menyalin, memodifikasi,
 dan mendistribusikan kode sumber dengan tetap mencantumkan
 hak cipta dan ketentuan lisensi yang berlaku.
-
 Hak Cipta © 2026 Kelompok 8 Mahadata (IF25-40402),
 Program Studi Teknik Informatika, Institut Teknologi Sumatera.
-
 Lisensi kode: [MIT License](LICENSE).
-
 Lisensi dataset: Creative Commons Attribution 4.0
 International (CC BY 4.0).
 
