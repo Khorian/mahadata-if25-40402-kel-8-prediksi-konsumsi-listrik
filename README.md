@@ -145,7 +145,20 @@ Hasil lengkap dan pembahasan: lihat laporan akhir (`docs/laporan-akhir.pdf`).
 - **Bias Data dan Keterbatasan:** Dataset berasal dari satu rumah tangga di Sceaux, Prancis (2006–2010, iklim empat musim) sehingga tidak dapat digeneralisasi langsung untuk karakteristik rumah tangga di wilayah lain, termasuk Indonesia. Prediksi pada dasbor merupakan pengujian historis satu langkah berbasis fitur *lag*, bukan peramalan *real-time* untuk periode tanpa data sensor.
 - **Pencegahan *Data Leakage*:** Karena `Global_intensity` berkorelasi sangat tinggi (r = 0,99) dengan target `Global_active_power`, pemodelan akhir menggunakan nilai masa lalu (*lag* t-1) untuk `Global_intensity` dan `Voltage` serta pembagian data kronologis 80:20 agar tidak terjadi kebocoran data.
 - **Penggunaan Alat Bantu AI:** Alat bantu berbasis kecerdasan artifisial digunakan secara terbatas untuk membantu penyusunan dokumentasi dan referensi penulisan kode; seluruh kode sumber telah ditinjau, diuji, dan dipahami oleh setiap anggota kelompok.
-- **Lisensi kode:** [isi lisensi kode, misal: MIT License] (lihat berkas `LICENSE`).
+- **Lisensi kode:** 
+Kode sumber proyek ini dilisensikan di bawah MIT License.
+
+Pengguna diperbolehkan menggunakan, menyalin, memodifikasi,
+dan mendistribusikan kode sumber dengan tetap mencantumkan
+hak cipta dan ketentuan lisensi yang berlaku.
+
+Hak Cipta © 2026 Kelompok 8 Mahadata (IF25-40402),
+Program Studi Teknik Informatika, Institut Teknologi Sumatera.
+
+Lisensi kode: [MIT License](LICENSE).
+
+Lisensi dataset: Creative Commons Attribution 4.0
+International (CC BY 4.0).
 
 ## 10. Pustaka dan Ucapan Terima Kasih
 
