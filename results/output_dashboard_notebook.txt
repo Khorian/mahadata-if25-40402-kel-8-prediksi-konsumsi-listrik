@@ -1,0 +1,11 @@
+Data dashboard siap: 6,829 rekaman prediksi per jam.
+Periode: 2010-02-05 10:00:00 s.d. 2010-11-26 21:00:00
+R² referensi grafik GBT: 0.9907
+R² hasil evaluasi file prediksi: 0.5648
+
+/usr/local/lib/python3.13/dist-packages/IPython/core/display.py:724: UserWarning:
+
+Consider using IPython.display.IFrame instead
+
+Dashboard berhasil dibuat.
+File HTML tersimpan: /content/dashboard_konsumsi_listrik.html

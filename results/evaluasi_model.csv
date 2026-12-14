@@ -1,0 +1,4 @@
+model,rmse_kw,mae_kw,r2,jumlah_data_uji
+Linear Regression,0.5318,0.3816,0.4888,6829
+Random Forest Regressor,0.5072,0.3577,0.5350,6829
+GBT Regressor (Tuned CrossValidator),0.4907,0.3410,0.5648,6829

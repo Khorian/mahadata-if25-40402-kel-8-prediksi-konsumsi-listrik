@@ -1,0 +1,4 @@
+=== EKSPERIMEN KINERJA PARALEL (WAKTU & SPEEDUP) ===
+Konfigurasi: local[1] | Partisi: 2 | Waktu Eksekusi: 2.043 detik | Speedup: 1.00x
+Konfigurasi: local[2] | Partisi: 4 | Waktu Eksekusi: 1.043 detik | Speedup: 1.96x
+Konfigurasi: local[4] | Partisi: 8 | Waktu Eksekusi: 1.184 detik | Speedup: 1.73x
