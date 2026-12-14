@@ -1,0 +1,10 @@
+# Versi mengikuti lingkungan yang kompatibel; kunci versi setelah uji runtime.
+pyspark
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+streamlit
+pyarrow
+IPython
